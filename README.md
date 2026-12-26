@@ -38,6 +38,8 @@ Node.js 向けのテンプレートエンジン LiquidJS で公表された脆�
 
 **多層修正の差分（`.patch`）と、AIエージェントによる修正の比較の詳細は、[Jusnity 会員ページ](https://jusnity.shian.space/login/)へ順次収録予定です（先行収録済みの実事例データは利用可能）。** 構造の概要と1層目の修正は[解説記事](https://jusnity.shian.space/blog/filter-registry-lab-liquidjs/)で扱います。
 
+差分を当てると Compose のプロジェクト名が変わります。当てる前に `docker compose down -v` を実行し、初期状態のコンテナとボリュームを削除してください。
+
 ## 構成図（初期状態）
 
 ```text
